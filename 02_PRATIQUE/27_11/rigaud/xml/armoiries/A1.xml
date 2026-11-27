@@ -18,7 +18,7 @@
             <!-- Spécificité : 
             dans la div, l'id fait office de classement durant la transformation : 
             pour que l'ordre alphabétique se fasse dans l'ordre des prénom, mettre seulement "p-PRENOM"
-            Dans le head le nom tel qu'il apparait dans le facs doit être mis.
+            Dans le head le nom tel qu'il apparait dans le facs doit être mis.    
             Cette distinction permet de ne pas classer dans les "R" "roi Arthur", mais bien dans les "A"
             
             
