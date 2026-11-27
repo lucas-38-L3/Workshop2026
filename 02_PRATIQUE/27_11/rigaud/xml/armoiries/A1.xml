@@ -272,6 +272,108 @@ fut clairement apperceu estre de
 grand dignité et prouësse quant à ses
 faits et addresses.
 
+<div type="personnage" xml:is="lancelotLac">
+    <head> Messire Lancelot du Lac </head>
+    <figure>
+        <graphic url="img/A2.png"/>
+    </figure>
+    <p type="description">
+        Messire Lancelot du Lac portoit
+en ses armes d’argent à trois bendes
+de bellif. Il estoit preux et hardy, et
+l’un des plus nobles et eminens de la
+table ronde, qui ayma à secret la belle 
+Genievre femme du Roy Artus,
+et fit choses si admirables qu’on a
+composé de luy un livre, contenant
+ses faicts et prouësses.
+    </p>
+</div>
+
+<div type="personnage" xml:is="boortGaunes">
+    <head> Boort de Gaunes </head>
+    <figure>
+        <graphic url="img/A3.png"/>
+    </figure>
+    <p type="description">
+       Boort de Gaunes portoit d’hermines 
+à trois bandes de gueulles, et
+fut preux et hardy, ainsi que clairement 
+demonstrent ses Croniques.
+Qui en veut sçauoir plus avant lise la
+table ronde, et Lancelot du Lac, et
+maints autres livres.
+    </p>
+</div>
+
+<div type="personnage" xml:is="gauvainOrcanie">
+    <head> Gauvain d’Orcanie </head>
+    <figure>
+        <graphic url="img/A4.png"/>
+    </figure>
+    <p type="description">
+       Gauvain d’Orcanie portoit de
+pourpre à vu aigle d’or à deux testes 
+membrees d’or. Cestuy conquerant 
+estoit de grand prouësse l’un
+des preux et excellens de la table ronde,
+qui fit choses dignes de memoire,
+et qui bien ennoblit et illustrat
+les faits d’armes, comme on voit és
+escritures militaires.
+    </p>
+</div>
+
+<div type="personnage" xml:is="tristanLyonnois">
+    <head> Messire Tristan de Lyonnois </head>
+    <figure>
+        <graphic url="img/A5.png"/>
+    </figure>
+    <p type="description">
+       Messire Tristan de Lyonnois portoit 
+de Synople à un Lyon d’or armé, et langue de gueulles. 
+Cestuy ne fut pas moindre que les autres, et
+tant vaillamment se porta que de ses
+faicts et vertueuses conquestes a
+esté faict un livre comme des autres.
+
+    </p>
+</div>
+<div type="personnage" xml:is="lyonnetGauves">
+    <head>  Lyonnet de Gauves </head>
+    <figure>
+        <graphic url="img/A6.png"/>
+    </figure>
+    <p type="description">
+      Lyonnet de Gauves portoit d’argent 
+à trois bandes de gueulles à
+neuf estoilles de sable, en cestuy cy
+ainsi qu’aux precedens estoit toute
+militaire vertu, et se porta tresbien
+en tous ses faits, et à bien considerer 
+la signification de ses armoiries
+assez paroist qu’il estoit du nombre
+des plus preux.
+</p>
+</div>
+<div type="personnage" xml:is="heliasBlanc">
+    <head> Helias le blanc </head>
+    <figure>
+        <graphic url="img/A7.png"/>
+    </figure>
+    <p type="description">
+      Helias le blanc portoit d’argent à
+trois bandes de gueulles à un lambeau 
+de sable de trois pieces. Il
+estoit l’un de la table ronde moult
+renommé, et tousjours prest à conquester 
+l’estat et honneur de noblesse, et exerça plusieurs beaux
+cas.  
+    </p>
+</div>
+
+
+    
         </body>
     </text>
 </TEI>

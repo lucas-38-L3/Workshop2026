@@ -58,6 +58,25 @@
 
 --------------- Element 102 ---------------
 <!-- Indique le numéro de l'image à lier sous le format "A"+ n°élément : ici "A82.png" : CETTE LIGNE DOIT ÊTRE SUPPRIMÉE APRÈS -->
+
+<div type="personnonage" xml:id="p-royMalaquin">
+    <head> Le Roy Malaquin </head>
+    
+    <figure xml:id="img-royMalaquin">
+        <graphic url="img/A102.png"/>
+    </figure>
+    
+    <p type="description">
+        Le Roy Malaquin d’outre les
+marches de Galonne en ses armes
+portoit d’or à une teste de morien
+couronnee d’argent. Cestuy demonstre 
+par ses armoiries qu’il
+estoit de grand effect, et s’appliquoit 
+à honneur et chevalerie. </p>
+
+</div>
+
 Le Roy Malaquin d’outre les marches de Galonne
 
 Le Roy Malaquin d’outre les
@@ -69,6 +88,23 @@ estoit de grand effect, et s’appliquoit
 à honneur et chevalerie.
 
 --------------- Element 103 ---------------
+
+<div type="personnonage" xml:id="p-persidesGent">
+    <head> Persides le Gent </head>
+    
+    <figure xml:id="img-persidesGent">
+        <graphic url="img/A103.png"/>
+    </figure>
+    
+    <p type="description">
+        Persides le Gent en ses armes
+portoit d’argent semé de tourteaux
+azur. Cestuy cy fut courtois, plaisant 
+et gorgias, et pour ceste cause
+fut il surnommé le gent. </p>
+
+</div>
+
 Persides le Gent
 
 Persides le Gent en ses armes
@@ -78,6 +114,25 @@ et gorgias, et pour ceste cause
 fut il surnommé le gent.
 
 --------------- Element 104  ---------------
+
+
+<div type="personnonage" xml:id="p-sibiliasDuresMains">
+    <head> Sibilias aux dures mains </head>
+    
+    <figure xml:id="img-sibiliasDuresMains">
+        <graphic url="img/A104.png"/>
+    </figure>
+    
+    <p type="description">
+        Sibilias aux dures mains portoit
+en son escusson d’or à un feu de
+gueulles. Il fut nommé aux dures
+mains à raison de force et constance 
+qu’il avoit, et estoit ardant comme 
+feu en ses faicts. </p>
+
+</div>
+
 Sibilias aux dures mains
 
 Sibilias aux dures mains portoit
@@ -88,6 +143,23 @@ qu’il avoit, et estoit ardant comme
 feu en ses faicts.
 
 --------------- Element 105 ---------------
+
+
+<div type="personnonage" xml:id="p-sinadosEsil">
+    <head> Sinados l’Esil </head>
+    
+    <figure xml:id="img-sinadosEsil">
+        <graphic url="img/A105.png"/>
+    </figure>
+    
+    <p type="description">
+        Sinados l’Esil portoit de gueules 
+à un filet d’or. Il estoit de belle
+stature, plaisant à voir et gracieux,
+et fit chose de grand memoire. </p>
+
+</div>
+
 Sinados l’Esil
 
 Sinados l’Esil portoit de gueules 
@@ -96,6 +168,23 @@ stature, plaisant à voir et gracieux,
 et fit chose de grand memoire.
 
 --------------- Element 106  ---------------
+
+<div type="personnonage" xml:id="p-arphazarGrosCœur">
+    <head> Arphazar le gros cœur </head>
+    
+    <figure xml:id="img-arphazarGrosCœur">
+        <graphic url="img/A106.png"/>
+    </figure>
+    
+    <p type="description">
+        Alphazar le gros cœur portoit
+de sable à un sautouer d’argent. Il
+estoit de preuse conqueste, qui bien
+fit et moult exploicta l’accomplissement 
+de ses belles entreprintes. </p>
+
+</div>
+
 Arphazar le gros cœur
 
 Alphazar le gros cœur portoit

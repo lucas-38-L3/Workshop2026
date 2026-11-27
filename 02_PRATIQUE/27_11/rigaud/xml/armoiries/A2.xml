@@ -57,65 +57,83 @@
                     et associez à la table ronde. </p>
             </div>
 
---------------- Element 22 ---------------
-<!-- Indique le numéro de l'image à lier sous le format "A"+ n°élément : ici "A22.png" : CETTE LIGNE DOIT ÊTRE SUPPRIMÉE APRÈS -->
-Giron le Courtois
 
-Giron le Courtois portoit d’or.
-Cestuy Giron le Courtois correspondoit 
+<!-- Indique le numéro de l'image à lier sous le format "A"+ n°élément : ici "A22.png" : CETTE LIGNE DOIT ÊTRE SUPPRIMÉE APRÈS -->
+<div type="personnage" xml:id="p-gironCourtois">
+    <head> Giron le Courtois portoit d’or </head>
+    
+    <figure xml:id="img-gironCourtois">
+        <graphic url="img/A22.png"/>
+    </figure>
+    <p type="description">Cestuy Giron le Courtois correspondoit 
 à son nom en condition et
 valeur, simplicité et bonne contenance 
 de toutes ses manieres de faires
 De luy et de ses beaux faicts a esté
 faict un livre digne d’estre veu et
-regardé au long.
+regardé au long.</p>
+</div>
 
---------------- Element 23 ---------------
-Seguram le Brun
-
-Seguram le Brun portoit d’or à
+<div type="personnage" xml:id="p-seguramBrun">
+    <head> Seguram le Brunr </head>
+    <figure xml:id="img-seguramBrun">
+        <graphic url="img/A23.png"/>
+    </figure>
+    <p type="description">Seguram le Brun portoit d’or à
 un Dragon de sable armé et langue
 de sinople. Il estoit l’un de l’accomplissement 
 de la table ronde,
 preux et hardy, et embellissant la
 gloire et l’honneur de ses armes et
-prouësses.
+prouësses.</p>
+</div>
 
---------------- Element 24 ---------------
-Galehaut le blanc
-
-Galehaut le blanc portoit d’or
+<div type="personnage" xml:id="p-galehautBlanc">
+    <head> Galehaut le blanc </head>
+    <figure xml:id="img-galehautBlanc">
+        <graphic url="img/A24.png"/>
+    </figure>
+    <p type="description">Galehaut le blanc portoit d’or
 à un dragon de gueulles armé, et
 langue de sable. Cestuy aussi estoit
 cogneu à ses armoiries auoir esté
 de preux et excellent estat quant
-aux arts et faicts de chevalerie.
+aux arts et faicts de chevalerie.</p>
+</div>
 
---------------- Element 25  ---------------
-Le Roy Meliadus
-
-Le Roy Meliadus portoit de synople.
+<div type="personnage" xml:id="p-royMeliadus">
+    <head> Le Roy Meliadus </head>
+    <figure xml:id="img-royMeliadus">
+        <graphic url="img/A25.png"/>
+    </figure>
+    <p type="description">Le Roy Meliadus portoit de synople.
 Ce noble Roy fut un des
 plus eslevez en prouësse, pouvoir et
 force de bras et de corps, qu’il est
 possible de raconter, et de ses beaux
 faicts et triumphes a esté faict et
-composé grands livres et volumes.
+composé grands livres et volumes.</p>
+</div>
 
---------------- Element 26 ---------------
-Le Roy Ban de Benoic
-
-Le Roy Ban de Benoic portoit
+<div type="personnage" xml:id="p-royBanBenoic">
+    <head> Le Roy Ban de Benoic </head>
+    <figure xml:id="img-royBanBenoic">
+        <graphic url="img/A26.png"/>
+    </figure>
+    <p type="description">Le Roy Ban de Benoic portoit
 d’argent à trois bandes de bellif.
 Il estoit doux et debonnaire, prest
 et appareillé à servir à chacun, et
 s’employer à tous nobles faicts
-d’armes.
+d’armes.</p>
+</div>
 
--------------- Element 27 ---------------
-Le Roy Boort de Gauves
-
-Le Roy Boort de Gauves portoit
+<div type="personnage" xml:id="p-royBoortGauves">
+    <head> Le Roy Boort de Gauves </head>
+    <figure xml:id="img-royBoortGauves">
+        <graphic url="img/A27.png"/>
+    </figure>
+    <p type="description">Le Roy Boort de Gauves portoit
 d’argent à trois bandes de gueulles
 semé d’estoilles de sable. Cestuy cy
 estoit fort puissant en tous nobles
@@ -123,60 +141,79 @@ faicts d’armes et prouësses, et fut
 l’un des imitateurs et illustrateurs
 de la table ronde, et sont plusieurs
 qui ont veu aucunes Croniques et
-Romans faicts à son honneur.
+Romans faicts à son honneur.</p>
+</div>
 
---------------- Element 28 ---------------
-Le Roy Karados
-
-Le Roy Karados portoit d’azur
+<div type="personnage" xml:id="p-royKarados">
+    <head> Le Roy Karados </head>
+    <figure xml:id="img-royKarados">
+        <graphic url="img/A28.png"/>
+    </figure>
+    <p type="description">Le Roy Karados portoit d’azur
 à une couronne d’argent. Cestuy
 Roy estoit de singuliere grace, plaisant 
 et profitant à tous, et meritoit
 bien selon l’insinuation de ses armes 
-estre Roy de nom et de faict.
+estre Roy de nom et de faict.</p>
+</div>
 
---------------- Element 29 ---------------
-Le Roy Lac
-
-Le Roy Lac portoit d’or à trois
+<div type="personnage" xml:id="p-royLac">
+    <head> Le Roy Lac </head>
+    <figure xml:id="img-royLac">
+        <graphic url="img/A29.png"/>
+    </figure>
+    <p type="description">Le Roy Lac portoit d’or à trois
 testes de dragons de gueulles, langues 
 de sinople. Aucuns ont cuydé
 cestuy-cy estre de l’origine de
 Lancelot du Lac, qui est chose
 bien possible, et aussi a-il imité aucuns 
-nobles faicts d’iceluy Lancelot du Lac.
+nobles faicts d’iceluy Lancelot du Lac.</p>
+</div>
 
---------------- Element 30 ---------------
-Le Roy de Clares
-
-Le Roy de Clares en ses armes
+<div type="personnage" xml:id="p-royClares">
+    <head> Le Roy de Clares </head>
+    <figure xml:id="img-royClares">
+        <graphic url="img/A30.png"/>
+    </figure>
+    <p type="description">Le Roy de Clares en ses armes
 portoit d’or à une Croix potence
 de gueulles. Ce Roy de Clares fut
 moult noble et illustre et en tous
-et chacuns ses beaux faicts.
+et chacuns ses beaux faicts.</p>
+</div>
 
---------------- Element 31 ---------------
-Le Roy Urien
-
-Le Roy Urien portoit d’azur à
+<div type="personnage" xml:id="p-royUrien">
+    <head> Le Roy Urien </head>
+    <figure xml:id="img-royUrien">
+        <graphic url="img/A31.png"/>
+    </figure>
+    <p type="description">Le Roy Urien portoit d’azur à
 un Lyon d’or armé et langue de
 gueulles, pas n’estoit des derniers
 et extremes en ces nobles conquestes,
 ains fut de la superieure bande
 de la grand table ronde, bien signifié 
 estre preux et hardy par le Lyon
-qu’il portoit en ses armes.
-
+qu’il portoit en ses armes.</p>
+</div>
 --------------- Element 32 ---------------
-Le Roy Loth d’Orchanie
-
-Le Roy Loth d’Orchanie portoit 
+<div type="personnage" xml:id="p-royLothOrchanie">
+    <head> Le Roy Loth d’Orchanie </head>
+    <figure xml:id="img-royLothOrchanie">
+        <graphic url="img/A32.png"/>
+    </figure>
+    <p type="description">Le Roy Loth d’Orchanie portoit 
 de pourpre à un Aigle d’or à
 deux testes membrees d’azur. Cestuy 
 cy estoit du pays d’Orchanie,
 preux et magnanime autant qu’il est
 possible, dont il merite d’estre nombré 
-au beau ranc de la table ronde.
+au beau ranc de la table ronde.</p>
+</div>
+
+
+
 
 --------------- Element 33 ---------------
 Le Roy Ryon

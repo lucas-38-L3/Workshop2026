@@ -56,34 +56,50 @@
 
             
            
-            --------------- Element 162  ---------------
-<!-- Indique le numéro de l'image à lier sous le format "A"+ n°élément : ici "A162.png" : CETTE LIGNE DOIT ÊTRE SUPPRIMÉE APRÈS -->
-            Dalides de la riviere
-            
-            Dalides de la Riviere portoit
+
+        <div type="personnage" xml:id="p-alidesriviere">
+            <head> Dalides de la riviere </head>
+            <figure xml:id="img-alidesriviere">
+                <graphic url="img/A162.png"/>
+                                </figure>
+            <p type= "description"> Dalides de la Riviere portoit
             d’argent à deux Daulphins de sable,
             adoussez langues de gueulles. Il fut
             magnanime et fort encouragé, et
-            tant travailla qu’il fut l’un de la Table ronde.
+            tant travailla qu’il fut l’un de la Table ronde.</p>
+       </div>
+
             
-            --------------- Element 163 ---------------
-            Arain du Pin
+         
+        <div type="personnage" xml:id="p-airinpin">
+            <head> Arain du Pin </head>
             
-            Arain du Pin en ses armes portoit 
+            <figure xml:id="img-airinpin">
+                <graphic url="img/A163.png"/>
+            </figure>
+            <p type="description"> Arain du Pin en ses armes portoit 
             de sinople à trois pommes de
             Pin. Je laisse la cause pour laquelle
             il fut ainsi nommé, car ce n’est point
-            sans aucune raison.
+            sans aucune raison.</p>
+        </div>
             
-            --------------- Element 164  ---------------
-            Arganor le Riche
             
-            Arganor le Riche portoit de sable
+            
+        <div type="personnage" xml:id="p-arganorriche">
+                <head> Arganor le Riche </head>
+
+                <figure xml:id="img-arganorriche">
+                    <graphic url="img/A164.png"/> 
+                </figure>
+
+                <p type="description">="Arganor le Riche portoit de sable
             à un Chevalier armé d’or à une
             hache de Sinople au poin, emmanchee 
             de gueulles, le bout d’or, et
             son espee de mesme. Il estoit compagnon 
-            et participant de la table ronde.
+            et participant de la table ronde."</p>
+        </div>
             
             --------------- Element 165  ---------------
             Melias le beau Chevalier

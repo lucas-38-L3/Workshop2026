@@ -58,57 +58,94 @@
 
 --------------- Element 122  ---------------
 <!-- Indique le numéro de l'image à lier sous le format "A"+ n°élément : ici "A122.png" : CETTE LIGNE DOIT ÊTRE SUPPRIMÉE APRÈS -->
-Froyadus le Gay
-
-Froyadus le Gay portoit une
+<div type="personnage" xml:id ="p-FroyadusLeGay">
+    <head> Froyadus le Gay </head>
+    
+    <figure xml:id="img-froyaduslegay">
+        <graphic url="img/A122.png"/>
+    </figure>
+    
+    <p type="description"> Froyadus le Gay portoit une
 poincte de gueulles le maistre d’or.
 Cestuy-cy estoit de la bande des
 autres preux de la table ronde, digne
 de grand bruict et longue memoire,
-et si estoit joyeux ce semble.
+et si estoit joyeux ce semble. </p>
+</div>
 
---------------- Element 123  ---------------
-Rousselin de l’autre monde
 
-Rousselin de l’autre monde portoit 
+
+<div type="personnage" xml:id="p-RousselinDelAutreMonde">
+    <head> Rousselin de l'autre monde </head>
+    
+    <figure xml:id="img-rousselin">
+        <graphic url="img/A123.png"/>
+    </figure>
+    
+    <p type="description"> Rousselin de l’autre monde portoit 
 d’or à un homme sauvage de
 sable embastonné de gueulles. Il
 estoit vaillant champion aux armes
 et de grand diligence et curiosité,
 et fut nommé de l’autre monde à
 raison qu’il estoit merveilleux de
-faicts et de gestes.
+faicts et de gestes. </p>
+</div>
 
---------------- Element 124  ---------------
-Courrant de Roche dure
 
-Courrant de Roche dure portoit 
+
+<div type="personnage" xml:id="p-CourrantDeRocheDure">
+    <head> Courrant de Roche dure </head>
+    
+    <figure xml:id="img-courrantRoche">
+        <graphic url="img/A124.png"/>
+    </figure>
+    
+    <p type="description"> Courrant de Roche dure portoit 
 de sable à trois connils d’argent 
 onglez de gueulles. Il fut
 preux et hardy, et desiroit souvent
 aller à la chasse aux connils et aux
-lievres.
+lievres. </p>
+</div>
 
---------------- Element 125  ---------------
-Armond au verd Serpent
 
-Armon au verd serpent portoit
+
+<div type="personnage" xml:id="p-ArmondAuVerdSerpent">
+    <head> Armond au verd Serpent </head>
+    
+    <figure xml:id="img-armondSerpent">
+        <graphic url="img/A125.png"/>
+    </figure>
+    
+    <p type="description"> Armon au verd serpent portoit
 d’or à un Griffon de sinople membré 
 et armé d’argent. Il fut de la table 
 ronde grand conquerant comme 
 les autres, songneux et curieux
-en ses affaires.
+en ses affaires. </p>
+</div>
 
---------------- Element 126  ---------------
-Ferrand du Tertre
 
-Ferrand du Tertre portoit de
+
+
+<div type="personnage" xml:id="p-ferrandDuTertre">
+    <head> Ferrand du Tertre </head>
+    
+    <figure xml:id="img-ferrandTertre">
+        <graphic url="img/A126.png"/>
+    </figure>
+    
+    <p type="description"> Ferrand du Tertre portoit de
 gueulles à un Ours d’or armé de sable. 
 Il fut imitateur de toute noblesse,
 amyable, doux et courtoys,
 et croit-on qu’il portoit l’Ours en
 ses armes par succession d’armoirie
-de ses parens.
+de ses parens. </p>
+</div>
+
+
 
 --------------- Element 127  ---------------
 Thor le fils d’Arez

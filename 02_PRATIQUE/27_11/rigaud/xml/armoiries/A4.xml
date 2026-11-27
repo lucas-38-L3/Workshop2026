@@ -56,55 +56,86 @@
 
 
 
---------------- Element 62  ---------------
-<!-- Indique le numéro de l'image à lier sous le format "A"+ n°élément : ici "A62.png" : CETTE LIGNE DOIT ÊTRE SUPPRIMÉE APRÈS -->
-Ginglant Rochemond
+<div type="personnage" xml:id="p-GinglantRochemond"> 
+ <head> Ginglant Rochemond </head>
+ 
+ <figure xml:id="img-ginglantRochemond">
+     <graphic url="A62.png"/>
+     </figure> 
+     
+     <p type="description"> Ginglant Rochemond portoit 
+     d'argent à un baston de gueulles 
+     plein de neux. Combien qu’on ne 
+     trouve pas grand cas de cestuy-cy, 
+     toutesfois si est-il à nombrer avec
+     ceux de la table ronde. </p>
+</div>
 
-Ginglant Rochemond portoit
-d’argent à un baston de gueulles
-plein de neux. Combien qu’on ne
-trouve pas grand cas de cestuy-cy,
-toutesfois si est-il à nombrer avec
-ceux de la table ronde.
 
---------------- Element 63 ---------------
-Artus l’esbloy
+<div type="personnage" xml:id="p-ArtusEsbloy">
+    <head> Artus L'esbloy </head>
+    
+    <figure xml:id="img-ArtusEsbloy"> 
+    <graphic url="A63.png"/> 
+    </figure>
+    
+    <p type="description"> Artus l’esbloy portoit de sable à  
+    un espervier d’argent membré d’or.
+    Il avoit le cœur prompt aux armes,
+    et si estoit comme l’Espervier ardant 
+    à conquerir sa proye pour en
+    faire mention en la table ronde. </p>
+</div>
 
-Artus l’esbloy portoit de sable à 
-un espervier d’argent membré d’or.
-Il avoit le cœur prompt aux armes,
-et si estoit comme l’Espervier ardant 
-à conquerir sa proye pour en
-faire mention en la table ronde.
 
---------------- Element 64 ---------------
-Guallogrenant de Uvyndezores
 
-Guallogrenant de Uvyndezores
+<div type="personnage" xml:id="p-GuallogrenantUvyndezores"> 
+<head> Guallogrenant de Uvyndezores </head> 
+
+<figure xml:id="img-GuallogrenantUvyndezores"> 
+<graphic url="A64.png"/> 
+</figure> 
+
+<p type="description">Guallogrenant de Uvyndezores
 portoit de gueulles à deux gemelles 
 d’or. Il estoit de trespiteux
 courage et ne degerant jamais en
-ses preuses conquestes.
+ses preuses conquestes. </p>
+</div>
 
---------------- Element 65  ---------------
-Kandelis
 
-Kandelis portoit de gueulles à
+<div type="personnage" xml:id="p-kandelis"> 
+<head> Kandelis </head>
+
+<figure xml:id="img-Kandelis"> 
+<graphic url="A65.png"/> 
+</figure>
+
+<p type="description">Kandelis portoit de gueulles à
 trois espees d’argent, manches, roix,
 et pommeaux d’azur. L’intitulation
 de ce noble preux est fort illustree
 d’honneur et prouësse quant aux singularitez 
 de ses beaux faicts en tout
-art de chevalerie.
+art de chevalerie.</p>
+</div>
 
---------------- Element 66 ---------------
-Merangis des Ports
 
-Merangis des Ports portoit d’argent,
+<div type="personnage" xml:id="p-MarangisPorts"> 
+<head> Merangis des Ports </head>
+
+<figure xml:id="img-MarangisPorts"> 
+<graphic url="A66.png"/> 
+</figure>
+
+<p type="description">Merangis des Ports portoit d’argent,
 bordé de gueulles. Il estoit de
 preuse conqueste et fort estimé entre 
 ses compagnons et consors de
-la table ronde.
+la table ronde. </p>
+</div>
+
+
 
 --------------- Element 67 ---------------
 Gauvain le franc

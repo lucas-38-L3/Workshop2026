@@ -58,162 +58,269 @@
 <!-- Indique le numéro de l'image à lier sous le format "A"+ n°élément : ici "A82.png" : CETTE LIGNE DOIT ÊTRE SUPPRIMÉE APRÈS -->
 Bruyant des Isles
 
-Bruyant des Isles portoit de sable 
+
+
+<div type="Bruyant des Isles" xml:id="p-Bruyant des Isles">
+                <head> Bruyant des Isles </head>
+                
+                <figure xml:id="img-Bruyant des Isles">
+                    <graphic url="img/A82.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Bruyant des Isles portoit de sable 
 à un chien courant armé de
 gueulles. Il estoit de noble maintien,
 aymant tout honneur et
 prouësse, et cela assez bien demonstre 
-son escu au chien courant.
+son escu au chien courant. </p>
+            </div>
 
---------------- Element 83  ---------------
-Ozenal d’Effrangee
 
-Ozenal l’Effrangée portoit d’azur 
+
+
+
+
+<div type="Ozenal d’Effrangee" xml:id="p-Ozenal d’Effrangee">
+                <head> Ozenal d’Effrangee </head>
+                
+                <figure xml:id="img-Ozenal d’Effrangee">
+                    <graphic url="img/A83.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Ozenal l’Effrangée portoit d’azur 
 à un Leopard lyonné d’argent
 armé et langue de gueulles. Il estoit
 compagnon de la table ronde, lequel 
 fit choses dignes de memoire,
-dont il fut fort renommé.
+dont il fut fort renommé. </p>
+            </div>
+            
 
---------------- Element 84 ---------------
-Le chevalier d’Ester
 
-Le chevalier d’ester portoit de
+<div type="Le chevalier d’Ester" xml:id="p-Le chevalier d’Ester">
+                <head> Le chevalier d’Ester </head>
+                
+                <figure xml:id="img-Le chevalier d’Ester">
+                    <graphic url="img/A84.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Le chevalier d’ester portoit de
 gueulles à un Cerf d’or ongle et langue
 de sable. Il fut digne d’estre
 nombré auec autres de la table
-ronde, preux et treshardy conquerant.
+ronde, preux et treshardy conquerant. </p>
+            </div>
 
---------------- Element 85  ---------------
-Le varlet de Gluyne
-
-Le varlet de Gluyne portoit de
+<div type="Le varlet de Gluyne" xml:id="p-Le varlet de Gluyne">
+                <head> Le varlet de Gluyne </head>
+                
+                <figure xml:id="img-Le varlet de Gluyne">
+                    <graphic url="img/A85.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Le varlet de Gluyne portoit de
 Sable à un bort endentellé d’or et
 d’argent. On croit que cestuy-cy estoit 
 de serville condition, et pourtant 
 fut-il appellé varlet, ou autrement 
 portoit il ce nom, par l’appellation 
-de ceux de ses ancestres.
+de ceux de ses ancestres. </p>
+            </div>
 
---------------- Element 86  ---------------
-Heroys le Joyeux
-
-Heroys le Joyeux portoit d’arent 
+<div type="Heroys le Joyeux" xml:id="p-Heroys le Joyeux">
+                <head> Heroys le Joyeux </head>
+                
+                <figure xml:id="img-Heroys le Joyeux">
+                    <graphic url="img/A86.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Heroys le Joyeux portoit d’arent 
 à trois croix fichees de sable,
 Non sans cause fut-il surnommé le
 joyeux, car il estoit plaisant et coutois,
 et bien consomma toutes se
-amplettes.
+amplettes. </p>
+            </div>
 
---------------- Element 87 ---------------
-Fergus du blanc lieu
-
-Fergus du blanc lieu portoit pale 
+<div type="Fergus du blanc lieu" xml:id="p-Fergus du blanc lieu">
+                <head> Fergus du blanc lieu </head>
+                
+                <figure xml:id="img-Fergus du blanc lieu">
+                    <graphic url="img/A87.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Fergus du blanc lieu portoit pale 
 contre palle d’argent et de gueules.
 Ce surnom ne luy fut donné
 sans cause et occasion, et pourtant
-chacun en estime ce qu’il en poura inventer.
+chacun en estime ce qu’il en poura inventer. </p>
+            </div>
 
---------------- Element 88  ---------------
-Lot le coureur
-
-Lot le coureur portoit d’argent
+<div type="Lot le coureur" xml:id="p-Lot le coureur">
+                <head> Lot le coureur </head>
+                
+                <figure xml:id="img-Lot le coureur">
+                    <graphic url="img/A88.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                   Lot le coureur portoit d’argent
 à un corbeau de Sable membré d’azur.
 Il estoit beau coureur en tous
 faicts d’armes, mesmement à la lance,
 et est son escusson bien significatif 
-d’aucune noble chose.
+d’aucune noble chose. </p>
+            </div>
 
---------------- Element 89 ---------------
-Meliadus de l’Espinoye
-
-Meliadus de l’Espinoye portoit
+<div type="Meliadus de l’Espinoye" xml:id="p-Meliadus de l’Espinoye">
+                <head> Meliadus de l’Espinoye </head>
+                
+                <figure xml:id="img-Meliadus de l’Espinoye">
+                    <graphic url="img/A89.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Meliadus de l’Espinoye portoit
 l’or à trois Croix floronnees de
 gueulles. Cestuy est dict l’Espinoye 
 à la difference du Roy Meliadus,
 et sont ses armes moult fort
 nobles et de grand approbation en
-foy Chrestienne.
-
---------------- Element 90 ---------------
-Meliadus au noir œil
-
-Meliadus au noir œil portoit
+foy Chrestienne. </p>
+            </div>
+.
+<div type="Meliadus au noir œil" xml:id="p-Meliadus au noir œil">
+                <head> Meliadus au noir œil </head>
+                
+                <figure xml:id="img-Meliadus au noir œil">
+                    <graphic url="img/A90.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Meliadus au noir œil portoit
 d’argent à trois chevrons de sable
 Cestuy est un de ceux de la table
 ronde nommé Meliadus au noir œil
-pour quelque tache qu’il y avoit.
+pour quelque tache qu’il y avoit. </p>
+            </div>
 
---------------- Element 91 ---------------
-Ayglius des Vaux
-
-Ayglius des Vaux portoit de
+<div type="Ayglius des Vaux" xml:id="p-Ayglius des Vaux">
+                <head> Ayglius des Vaux </head>
+                
+                <figure xml:id="img-Ayglius des Vaux">
+                    <graphic url="img/A91.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Ayglius des Vaux portoit de
 gueulles à une fesse d’or crenelée
 de sable. Il fut fort estimé et de
 preuse conqueste comme ses compagnons, 
 qui tous firent merveilles
-et choses de moult grand renom.
+et choses de moult grand renom. </p>
+            </div>
 
---------------- Element 92  ---------------
-Jambourg du Chastel
-
-Jambourg du Chastel portoit
+<div type="Jambourg du Chastel" xml:id="p-Jambourg du Chastel">
+                <head> Jambourg du Chastel </head>
+                
+                <figure xml:id="img-Jambourg du Chastel">
+                    <graphic url="img/A92.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                   Jambourg du Chastel portoit
 de pourpre à un Lyon leopard d’argent 
 armé d’azur. Cestuy-cy ne forligna 
 pas en aucune condition d’honneur,
 ains fut vray imitateur de toute 
 noblesse, et des armoiries qu’il
-portoit.
+portoit. </p>
+            </div>
 
---------------- Element 93 ---------------
-Messire Clamorat
-
-Messire Clamorat portoit de
+<div type="Messire Clamorat" xml:id="p-Messire Clamorat">
+                <head> Messire Clamorat </head>
+                
+                <figure xml:id="img-Messire Clamorat">
+                    <graphic url="img/A93.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                   Messire Clamorat portoit de
 pourpre à un Lyon leopard d’or semé 
 de croisettes de mesme. Ceux
 qui ont veu maints livres et Croniques 
 peuvent assez juger de cestuy-cy, 
-et quelles choses il peut faire.
+et quelles choses il peut faire. </p>
+            </div>
 
---------------- Element 94  ---------------
-Surados des sept Fontaines
-
-Surados des sept Fontaines portoit 
+<div type="Surados des sept Fontaines" xml:id="p-Surados des sept Fontaines">
+                <head> Surados des sept Fontaines </head>
+                
+                <figure xml:id="img-Surados des sept Fontaines">
+                    <graphic url="img/A94.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Surados des sept Fontaines portoit 
 d’or et d’azur semé de larmes
 d’argent. Il fut surnommé des sept
 Fontaines à raison qu’il fit aucunes
 prouësses en sept lieux entre quelques 
-Fontaines.
+Fontaines. </p>
+            </div>
 
---------------- Element 95 ---------------
-Le varlet au Cercle
-
-Le varlet au Cercle portoit de
+<div type="Le varlet au Cercle" xml:id="p-Le varlet au Cercle">
+                <head> Le varlet au Cercle </head>
+                
+                <figure xml:id="img-Le varlet au Cercle">
+                    <graphic url="img/A95.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                 Le varlet au Cercle portoit de
 pourpre à un Cercle d’or lyé de sable.
 Cestuy fut ainsi nommé à cause 
 du grand Cercle d’or qu’il avoit
 en son escusson, et est ceste devise
-assez excellente.
+assez excellente. </p>
+            </div>
 
---------------- Element 96  ---------------
-Kaedins de Lonezerp
-
-Kaedins de Lonezerp portoit
+<div type="Kaedins de Lonezerp" xml:id="p-Kaedins de Lonezerp">
+                <head> Kaedins de Lonezerp </head>
+                
+                <figure xml:id="img-Kaedins de Lonezerp">
+                    <graphic url="img/A96.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Kaedins de Lonezerp portoit
 de gueulles à trois macles d’or. Il
 estoit des signez et arengez à la table 
 ronde, et fit son devoir tout
-ainsi que les autres.
+ainsi que les autres. </p>
+            </div>
 
---------------- Element 97  ---------------
-Lucan le bouteiller
-
-Lucan le bouteiller portoit en
+<div type="Lucan le bouteiller" xml:id="p-Lucan le bouteiller">
+                <head> Lucan le bouteiller </head>
+                
+                <figure xml:id="img-Lucan le bouteiller">
+                    <graphic url="img/A97.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Lucan le bouteiller portoit en
 ses armes d’or à un Loup de gueulles,
 armé de sable. Plusieurs ont
 prins la devise du Loup en leur armoiries,
 et non sans cause, comme
-cestuy-cy.
-
+cestuy-cy. </p>
+            </div>
 --------------- Element 98  ---------------
 Le Roy Galganeis de Norgalles
 
@@ -223,7 +330,21 @@ d’argent armé et langue de synople.
 Cestuy-cy estoit de merveilleux 
 courage, et bien le monstra en
 tous ses affaires.
-
+<div type="Lucan le bouteiller" xml:id="p-Lucan le bouteiller">
+                <head> Lucan le bouteiller </head>
+                
+                <figure xml:id="img-Lucan le bouteiller">
+                    <graphic url="img/A97.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Lucan le bouteiller portoit en
+ses armes d’or à un Loup de gueulles,
+armé de sable. Plusieurs ont
+prins la devise du Loup en leur armoiries,
+et non sans cause, comme
+cestuy-cy. </p>
+            </div>
 --------------- Element 99  ---------------
 Le Roy Aguysant d’Escosse
 
@@ -234,7 +355,21 @@ l’entour. Ce fut l’un des illustrateurs
 de la table ronde, qui fit choses 
 bien approuvees en tous faicts
 de noblesse.
-
+<div type="Lucan le bouteiller" xml:id="p-Lucan le bouteiller">
+                <head> Lucan le bouteiller </head>
+                
+                <figure xml:id="img-Lucan le bouteiller">
+                    <graphic url="img/A97.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Lucan le bouteiller portoit en
+ses armes d’or à un Loup de gueulles,
+armé de sable. Plusieurs ont
+prins la devise du Loup en leur armoiries,
+et non sans cause, comme
+cestuy-cy. </p>
+            </div>
 --------------- Element 100  ---------------
 Brumer de la Fontaine
 
@@ -244,6 +379,22 @@ d’argent sur le tout. Cestuy
 jamais ne s’espargna en la conqueste 
 de toutes belles choses, et mes
 mement es faicts d’armes.
+
+<div type="Lucan le bouteiller" xml:id="p-Lucan le bouteiller">
+                <head> Lucan le bouteiller </head>
+                
+                <figure xml:id="img-Lucan le bouteiller">
+                    <graphic url="img/A97.png"/> 
+                </figure>
+                
+                <p type="description"> 
+                    Lucan le bouteiller portoit en
+ses armes d’or à un Loup de gueulles,
+armé de sable. Plusieurs ont
+prins la devise du Loup en leur armoiries,
+et non sans cause, comme
+cestuy-cy. </p>
+            </div>
             
         </body>
     </text>

@@ -68,6 +68,20 @@ geulles armé de synople. Il estoit
 l’un de ceux qui amplifierent la table 
 ronde, preux, vaillant et hardy.
 
+<div type = "personnage" xml:id="gallehault">
+<head> Gallehault </head>
+
+<figure> xml:id="img-gallehault"
+<graphic url="img/A42.png"/>
+</figure>
+
+<p type="description" > Gallehault portoit d’argent semé 
+d’estoilles d’azur, à un Lyon de
+geulles armé de synople. Il estoit
+l’un de ceux qui amplifierent la table 
+ronde, preux, vaillant et hardy.
+</p>
+</div>
 --------------- Element 43 ---------------
 Lamorat de Lystenois
 
@@ -77,6 +91,21 @@ un Leopard d’argent armé de gueulles.
 Il estoit de trespreux maintien
 et bien entretenant les armes.
 
+<div type = "personnage" xml:id="lamoratlystenois">
+<head> Lamorat de Lystenois </head>
+
+<figure> xml:id="img-lamoratlystenois"
+<graphic url="img/A43.png"/>
+</figure>
+
+<p type="description" > Lamorat de Lystenois portoit
+pourpre semé de croisettes d’or à
+un Leopard d’argent armé de gueulles.
+Il estoit de trespreux maintien
+et bien entretenant les armes.
+</p>
+</div>
+
 --------------- Element 44  ---------------
 Brunor de Gauves
 
@@ -85,6 +114,21 @@ semé de croissans de sable à
 trois bandes de gueulles. Cestuy
 estoit du nombre des autres, et
 esmeu à labeur de preuses conquestes.
+
+<div type = "personnage" xml:id="brunorgauves">
+<head> Brunor de Gauves </head>
+
+<figure> xml:id="img-brunorgauves"
+<graphic url="img/A44.png"/>
+</figure>
+
+<p type="description" > Brunor de Gauves portoit d’argent
+semé de croissans de sable à
+trois bandes de gueulles. Cestuy
+estoit du nombre des autres, et
+esmeu à labeur de preuses conquestes.
+</p>
+</div>
 
 --------------- Element 45  ---------------
 Le bon Chevalier de Norgales
@@ -96,6 +140,22 @@ bien famé en tous ses affaires contendant
 fort en l’acquisition de
 gloire et honneur.
 
+<div type = "personnage" xml:id="norgales">
+<head> Le bon Chevalier de Norgales </head>
+
+<figure> xml:id="img-norgales"
+<graphic url="img/A45.png"/>
+</figure>
+
+<p type="description" > Le bon chevalier de Norgales
+portoit en ses armes de gueulles à
+trois pates de Lyon d’or. Il estoit
+bien famé en tous ses affaires contendant 
+fort en l’acquisition de
+gloire et honneur.
+</p>
+</div>
+
 --------------- Element 46  ---------------
 Henry de Ryuel
 
@@ -105,6 +165,22 @@ de langues de gueulles, à gouttes
 d’or. Il estoit moult grand zelateur 
 d’honneur et de gloire, et grandement 
 dignifia la gloire de la table ronde.
+
+<div type = "personnage" xml:id="henryryuel">
+<head> Henry de Ryuel </head>
+
+<figure> xml:id="img-henryryuel"
+<graphic url="img/A46.png"/>
+</figure>
+
+<p type="description" > Henry de Ryuel portoit de sinople 
+à un Leopard d’argent, armé
+de langues de gueulles, à gouttes
+d’or. Il estoit moult grand zelateur 
+d’honneur et de gloire, et grandement 
+dignifia la gloire de la table ronde.
+</p>
+</div>
 
 --------------- Element 47 ---------------
 Messire Gullat
